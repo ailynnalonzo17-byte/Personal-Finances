@@ -1,0 +1,114 @@
+{
+  "account": "checking",
+  "entries": [
+    {
+      "amount": 4355.12,
+      "category": "Chris - Pension",
+      "cleared": true,
+      "confidence": "H",
+      "date": "2026-12-01",
+      "description": "TEAMSTERS PAYMENTS PPD ID: 3046100016",
+      "group": "Income",
+      "id": "chase_2026-12-01_teamsters",
+      "note": "December pension",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": 78,
+      "category": "Others - Income",
+      "cleared": true,
+      "confidence": "M",
+      "date": "2026-12-01",
+      "description": "ZELLE PAYMENT FROM RHIAN ABIGAIL ALMO 31844235469",
+      "group": "Income",
+      "id": "chase_2026-12-01_rhian78a",
+      "note": "What are the two $78 from Rhian for? confirm",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": 78,
+      "category": "Others - Income",
+      "cleared": true,
+      "confidence": "M",
+      "date": "2026-12-01",
+      "description": "ZELLE PAYMENT FROM RHIAN ABIGAIL ALMO 31847305453",
+      "group": "Income",
+      "id": "chase_2026-12-01_rhian78b",
+      "note": "What are the two $78 from Rhian for? confirm",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -158.73,
+      "category": "Key Salary",
+      "cleared": true,
+      "confidence": "M",
+      "date": "2026-12-01",
+      "description": "TAPTAP SEND",
+      "group": "Expenses",
+      "id": "chase_2026-12-01_taptap",
+      "note": "Taptap - Key salary? (or Prulife?) confirm",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -500,
+      "category": "Others",
+      "cleared": true,
+      "confidence": "M",
+      "date": "2026-12-01",
+      "description": "CHECK # 289",
+      "group": "Expenses",
+      "id": "chase_2026-12-01_check289",
+      "note": "Who was check #289 to? confirm",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -500,
+      "category": "Others",
+      "cleared": true,
+      "confidence": "M",
+      "date": "2026-12-01",
+      "description": "CHECK # 288",
+      "group": "Expenses",
+      "id": "chase_2026-12-01_check288",
+      "note": "Who was check #288 to? confirm",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": 0.48,
+      "category": "Transfer - PayPal to Checking",
+      "cleared": true,
+      "confidence": "H",
+      "date": "2026-12-02",
+      "description": "ORIG CO NAME:PAYPAL CO ENTRY DESCR:TRANSFER (pending)",
+      "group": "Transfer",
+      "id": "chase_2026-12-02_paypal048",
+      "note": "Pending 12/2",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -158.73,
+      "category": "Key Salary",
+      "cleared": true,
+      "confidence": "M",
+      "date": "2026-12-02",
+      "description": "TAPTAP SEND (pending)",
+      "group": "Expenses",
+      "id": "chase_2026-12-02_taptap_pending",
+      "note": "Pending 12/2 - a 2nd $158.73 Taptap, or the same one? confirm",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -47.93,
+      "category": "Affirm",
+      "cleared": true,
+      "confidence": "H",
+      "date": "2026-12-01",
+      "description": "AFF HOWLER BIKE P (pending) - Affirm Howler 7/12",
+      "group": "Debt",
+      "id": "loan_affirm-howler-bike-park_7",
+      "note": "Pending 12/2",
+      "source": "Chase screenshot"
+    }
+  ],
+  "month": "2026-12"
+}
