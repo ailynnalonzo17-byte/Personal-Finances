@@ -2365,26 +2365,26 @@
     },
     {
       "amount": -20,
-      "category": "Others",
+      "category": "Food - Misc",
       "cleared": true,
-      "confidence": "M",
+      "confidence": "H",
       "date": "2026-11-25",
       "description": "HENDERSON SPORT SOCIAL",
       "group": "Expenses",
       "id": "chase_2026-11-25_hss1",
-      "note": "Henderson Sport Social (pickleball?)",
+      "note": "Henderson Sport Social - misc (per you)",
       "source": "Chase screenshot"
     },
     {
       "amount": -20,
-      "category": "Others",
+      "category": "Food - Misc",
       "cleared": true,
-      "confidence": "M",
+      "confidence": "H",
       "date": "2026-11-25",
       "description": "HENDERSON SPORT SOCIAL",
       "group": "Expenses",
       "id": "chase_2026-11-25_hss2",
-      "note": "Henderson Sport Social (pickleball?)",
+      "note": "Henderson Sport Social - misc (per you)",
       "source": "Chase screenshot"
     },
     {
