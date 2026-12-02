@@ -39,14 +39,14 @@
     },
     {
       "amount": -158.73,
-      "category": "Key Salary",
+      "category": "Remittance - Aron",
       "cleared": true,
-      "confidence": "M",
+      "confidence": "H",
       "date": "2026-12-01",
       "description": "TAPTAP SEND",
       "group": "Expenses",
       "id": "chase_2026-12-01_taptap",
-      "note": "Taptap - Key salary? (or Prulife?) confirm",
+      "note": "Taptap to Aron (per you)",
       "source": "Chase screenshot"
     },
     {
@@ -87,14 +87,14 @@
     },
     {
       "amount": -158.73,
-      "category": "Key Salary",
+      "category": "Misc - Gail",
       "cleared": true,
-      "confidence": "M",
+      "confidence": "H",
       "date": "2026-12-02",
-      "description": "TAPTAP SEND (pending)",
+      "description": "TAPTAP SEND (pending) - to Analyn",
       "group": "Expenses",
       "id": "chase_2026-12-02_taptap_pending",
-      "note": "Pending 12/2 - a 2nd $158.73 Taptap, or the same one? confirm",
+      "note": "Taptap to Analyn for Gail's ferry (per you)",
       "source": "Chase screenshot"
     },
     {
