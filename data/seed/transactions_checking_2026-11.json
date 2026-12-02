@@ -2115,12 +2115,12 @@
       "amount": -3481.63,
       "category": "CC - Citibank",
       "cleared": true,
-      "confidence": "M",
+      "confidence": "H",
       "date": "2026-11-26",
       "description": "CITI CARD ONLINE PAYMENT 432181355922398",
       "group": "Debt",
       "id": "chase_2026-11-26_b06",
-      "note": "Big Citi payment - paid off the Costco card? confirm",
+      "note": "Paid off the Costco Citi card (per you)",
       "source": "Chase screenshot"
     },
     {
@@ -2338,6 +2338,18 @@
       "id": "chase_2026-11-30_b24",
       "note": "",
       "source": "Chase screenshot"
+    },
+    {
+      "amount": 3586.15,
+      "category": "Transfer - Pass-through",
+      "cleared": true,
+      "confidence": "R",
+      "date": "2026-11-26",
+      "description": "UNIDENTIFIED money in 11/25-11/26 (not seen yet)",
+      "group": "Transfer",
+      "id": "recon_2026-11-26_gap",
+      "note": "Placeholder so the ledger matches Chase ($4,106.20 on 12/2). Chase was $7,423.41 before the VS payment; replace with the real items from the 11/25-11/26 screenshot.",
+      "source": "Reconciliation"
     }
   ],
   "month": "2026-11"
