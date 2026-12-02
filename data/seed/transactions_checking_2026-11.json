@@ -2341,26 +2341,26 @@
     },
     {
       "amount": 3809.21,
-      "category": "Chris - UPS Income",
+      "category": "Others - Income",
       "cleared": true,
       "confidence": "H",
       "date": "2026-11-25",
       "description": "UNITED PARCEL SE PLN0006053 PPD ID: 4451271345",
       "group": "Income",
       "id": "chase_2026-11-25_ups",
-      "note": "UPS deposit",
+      "note": "Sale of UPS stock (per you)",
       "source": "Chase screenshot"
     },
     {
       "amount": 50,
-      "category": "Others - Income",
+      "category": "Verizon",
       "cleared": true,
-      "confidence": "M",
+      "confidence": "H",
       "date": "2026-11-25",
       "description": "ZELLE PAYMENT FROM KATRINA T PEREZ USB1SPCSZEU2",
-      "group": "Income",
+      "group": "Monthly Bills",
       "id": "chase_2026-11-25_katrina50",
-      "note": "What is the $50 from Katrina for? confirm",
+      "note": "Katrina's share of the Verizon bill (per you)",
       "source": "Chase screenshot"
     },
     {
