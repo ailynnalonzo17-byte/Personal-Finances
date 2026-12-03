@@ -184,7 +184,7 @@
     {
       "amount": -709.9,
       "category": "Auto Loan - Honda",
-      "cleared": false,
+      "cleared": true,
       "confidence": "H",
       "date": "2026-12-03",
       "description": "Capital One Auto (Honda) payment",
@@ -196,13 +196,25 @@
     {
       "amount": -706.36,
       "category": "Auto Loan - WRX",
-      "cleared": false,
+      "cleared": true,
       "confidence": "H",
       "date": "2026-12-03",
       "description": "Chase auto loan (WRX) payment",
       "group": "Debt",
       "id": "bill_auto-loan-wrx_2026-12",
       "note": "Paid 12/3 per you (amount assumed $706.36 like November) - not in Chase yet",
+      "source": "User report"
+    },
+    {
+      "amount": -637.1,
+      "category": "CC - AAA Visa (...8228)",
+      "cleared": false,
+      "confidence": "H",
+      "date": "2026-12-03",
+      "description": "AAA Visa (...8228) payment - Nov statement in full",
+      "group": "Debt",
+      "id": "bill_cc-aaa-visa-8228_2026-12",
+      "note": "Paid $637.10 in full 12/3 (due 12/6), per you - not in Chase yet",
       "source": "User report"
     }
   ],
