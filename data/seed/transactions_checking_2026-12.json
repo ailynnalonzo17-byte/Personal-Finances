@@ -82,7 +82,7 @@
       "description": "ORIG CO NAME:PAYPAL CO ENTRY DESCR:TRANSFER (pending)",
       "group": "Transfer",
       "id": "chase_2026-12-02_paypal048",
-      "note": "Pending 12/2",
+      "note": "Posted 12/2",
       "source": "Chase screenshot"
     },
     {
@@ -91,10 +91,10 @@
       "cleared": true,
       "confidence": "H",
       "date": "2026-12-02",
-      "description": "TAPTAP SEND (pending) - to Analyn",
+      "description": "TAPTAP SEND (...5438) - to Analyn",
       "group": "Expenses",
       "id": "chase_2026-12-02_taptap_pending",
-      "note": "Taptap to Analyn for Gail's ferry (per you)",
+      "note": "Taptap to Analyn for Gail's ferry (per you) - posted 12/2",
       "source": "Chase screenshot"
     },
     {
@@ -102,11 +102,83 @@
       "category": "Affirm",
       "cleared": true,
       "confidence": "H",
-      "date": "2026-12-01",
-      "description": "AFF HOWLER BIKE P (pending) - Affirm Howler 7/12",
+      "date": "2026-12-02",
+      "description": "AFF HOWLER BIKE P (...5851) Shop Pay - Affirm Howler 7/12",
       "group": "Debt",
       "id": "loan_affirm-howler-bike-park_7",
-      "note": "Pending 12/2",
+      "note": "Posted in Chase 12/2",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -38.91,
+      "category": "Shop - Tiktok",
+      "cleared": true,
+      "confidence": "H",
+      "date": "2026-12-02",
+      "description": "PAYPAL PURCHASE TIKTOK SHOP",
+      "group": "Expenses",
+      "id": "chase_2026-12-02_tiktok",
+      "note": "",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -30.47,
+      "category": "Affirm",
+      "cleared": true,
+      "confidence": "H",
+      "date": "2026-12-03",
+      "description": "AFF SELKIRK SPORT (...5851) Shop Pay - Selkirk 3/4",
+      "group": "Debt",
+      "id": "loan_affirm-selkirk-sport_3",
+      "note": "Pending 12/3",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -6.31,
+      "category": "CC - FPB",
+      "cleared": true,
+      "confidence": "H",
+      "date": "2026-12-03",
+      "description": "PREMIER BANKCARD AUTOPAY",
+      "group": "Debt",
+      "id": "bill_cc-fpb_2026-12",
+      "note": "First Premier AutoPay",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": 139.31,
+      "category": "Others - Income",
+      "cleared": true,
+      "confidence": "H",
+      "date": "2026-12-03",
+      "description": "UNITED PARCEL SE DV02DD2612",
+      "group": "Income",
+      "id": "chase_2026-12-03_ups_div",
+      "note": "UPS stock dividend",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -25.76,
+      "category": "Remittance - Aron",
+      "cleared": true,
+      "confidence": "M",
+      "date": "2026-12-03",
+      "description": "Sendwave (...5851)",
+      "group": "Expenses",
+      "id": "chase_2026-12-03_sendwave",
+      "note": "Sendwave - for Aron? confirm",
+      "source": "Chase screenshot"
+    },
+    {
+      "amount": -126.98,
+      "category": "Key Salary",
+      "cleared": true,
+      "confidence": "M",
+      "date": "2026-12-03",
+      "description": "Taptap Send (...5438)",
+      "group": "Expenses",
+      "id": "chase_2026-12-03_taptap",
+      "note": "Taptap - Key salary? confirm",
       "source": "Chase screenshot"
     }
   ],
