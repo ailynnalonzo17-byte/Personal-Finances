@@ -1,0 +1,55 @@
+{
+  "account": "capital1",
+  "month": "2026-12",
+  "cardCategory": "CC - Capital 1",
+  "entries": [
+    {
+      "id": "capital1_2026-12_0",
+      "date": "2026-11-27",
+      "description": "CAPITAL ONE AUTOPAY PYMT",
+      "amount": -100,
+      "category": "CC - Capital 1",
+      "group": "Debt",
+      "confidence": "H",
+      "note": "AutoPay from Chase",
+      "type": "payment",
+      "source": "Card statement PDF you uploaded"
+    },
+    {
+      "id": "capital1_2026-12_1",
+      "date": "2026-11-04",
+      "description": "CITY OF HENDERSON UTL HENDERSON NV",
+      "amount": 95.51,
+      "category": "Water",
+      "group": "Expenses",
+      "confidence": "H",
+      "note": "Henderson water (Nov bill), charged to this card",
+      "type": "purchase",
+      "source": "Card statement PDF you uploaded"
+    },
+    {
+      "id": "capital1_2026-12_2",
+      "date": "2026-11-29",
+      "description": "METAPAY*UK9S7JS6N4 MENLO PARK CA",
+      "amount": 1.99,
+      "category": "Others",
+      "group": "Expenses",
+      "confidence": "M",
+      "note": "Meta (Facebook/Instagram) purchase or subscription",
+      "type": "purchase",
+      "source": "Card statement PDF you uploaded"
+    },
+    {
+      "id": "capital1_2026-12_3",
+      "date": "2026-12-02",
+      "description": "Interest Charge on Purchases",
+      "amount": 27.01,
+      "category": "CC - Capital 1",
+      "group": "Debt",
+      "confidence": "H",
+      "note": "Interest charged by this card",
+      "type": "interest",
+      "source": "Card statement PDF you uploaded"
+    }
+  ]
+}

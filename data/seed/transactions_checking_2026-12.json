@@ -159,26 +159,26 @@
     },
     {
       "amount": -25.76,
-      "category": "Remittance - Aron",
+      "category": "Remittance - others",
       "cleared": true,
-      "confidence": "M",
+      "confidence": "H",
       "date": "2026-12-03",
       "description": "Sendwave (...5851)",
       "group": "Expenses",
       "id": "chase_2026-12-03_sendwave",
-      "note": "Sendwave - for Aron? confirm",
+      "note": "Cake for Kairon (per you), sent via Sendwave",
       "source": "Chase screenshot"
     },
     {
       "amount": -126.98,
-      "category": "Key Salary",
+      "category": "Haircut",
       "cleared": true,
-      "confidence": "M",
+      "confidence": "H",
       "date": "2026-12-03",
       "description": "Taptap Send (...5438)",
       "group": "Expenses",
       "id": "chase_2026-12-03_taptap",
-      "note": "Taptap - Key salary? confirm",
+      "note": "Eyebrow microblading (per you), paid via Taptap",
       "source": "Chase screenshot"
     }
   ],
