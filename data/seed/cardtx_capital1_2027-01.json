@@ -1,0 +1,19 @@
+{
+  "account": "capital1",
+  "month": "2027-01",
+  "cardCategory": "CC - Capital 1",
+  "entries": [
+    {
+      "id": "capital1_2027-01_0",
+      "date": "2026-12-03",
+      "description": "CITY OF HENDERSON UTL (pending)",
+      "amount": 81.05,
+      "category": "Water",
+      "group": "Expenses",
+      "confidence": "H",
+      "note": "Henderson water Dec bill - AutoPay on this card",
+      "type": "purchase",
+      "source": "Card screenshot you sent"
+    }
+  ]
+}
