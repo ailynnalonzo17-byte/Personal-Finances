@@ -192,6 +192,18 @@
       "id": "bill_auto-loan-honda_2026-12",
       "note": "Paid 12/3 per you - not in Chase yet",
       "source": "User report"
+    },
+    {
+      "amount": -706.36,
+      "category": "Auto Loan - WRX",
+      "cleared": false,
+      "confidence": "H",
+      "date": "2026-12-03",
+      "description": "Chase auto loan (WRX) payment",
+      "group": "Debt",
+      "id": "bill_auto-loan-wrx_2026-12",
+      "note": "Paid 12/3 per you (amount assumed $706.36 like November) - not in Chase yet",
+      "source": "User report"
     }
   ],
   "month": "2026-12"
