@@ -180,6 +180,18 @@
       "id": "chase_2026-12-03_taptap",
       "note": "Eyebrow microblading (per you), paid via Taptap",
       "source": "Chase screenshot"
+    },
+    {
+      "amount": -709.9,
+      "category": "Auto Loan - Honda",
+      "cleared": false,
+      "confidence": "H",
+      "date": "2026-12-03",
+      "description": "Capital One Auto (Honda) payment",
+      "group": "Debt",
+      "id": "bill_auto-loan-honda_2026-12",
+      "note": "Paid 12/3 per you - not in Chase yet",
+      "source": "User report"
     }
   ],
   "month": "2026-12"
